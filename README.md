@@ -12,4 +12,4 @@ Publicado na Vercel a partir deste repositório: cada alteração na branch `mai
 
 ---
 
-Daiane Caroline Laurenti · dlaurenti764@gmail.com
+Daiane Caroline Laurenti · laurentidaianec@gmail.com
