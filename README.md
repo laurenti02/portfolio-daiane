@@ -6,6 +6,8 @@
 
 Página única, sem dependências: todo o conteúdo está no `index.html`. Os projetos e a experiência ficam em listas no script do final do arquivo, então incluir um projeto novo é só acrescentar um item.
 
+**Acesse:** https://portfolio-daiane-wheat.vercel.app
+
 Publicado na Vercel a partir deste repositório: cada alteração na branch `main` atualiza o site.
 
 ---
