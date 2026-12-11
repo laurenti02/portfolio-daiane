@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfólio Daiane Laurenti</title>
+<meta name="claude:search" content="Portfólio profissional de uma desenvolvedora e analista júnior, com projetos de sistemas web, apps, automações e dashboards de Power BI. A página tem destaque para um sistema de gestão de devoluções, grade de projetos com tecnologias usadas, linha do tempo de experiência, competências, formação e contato. Visual em azul-marinho, laranja e branco. Também chamado de currículo online ou site pessoal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#060d1a);--ink:light-dark(#0b1b33,#eef3fb);--soft:light-dark(#4f5d74,#a9b6cc);--line:light-dark(#dfe5ee,#1c2b47);--card:light-dark(#f2f5fa,#0d1a30);--v:#ff6b1a;--vk:light-dark(#d9560b,#ff8c4a);--navy:#0b1b33;--blue:#1e5bff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,48px);margin-bottom:24px}
+a{color:inherit}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid currentColor}
+.btn.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--v);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+nav b{font-family:"Sofia Sans Condensed",sans-serif;font-size:22px;font-weight:800;margin-right:auto;white-space:nowrap}
+nav b i{font-style:normal;color:var(--v)}
+nav .scroll{display:flex;gap:18px;overflow-x:auto}
+nav .scroll a{text-decoration:none;color:var(--soft);font-weight:500;padding:10px 0;white-space:nowrap}
+nav .scroll a:hover{color:var(--ink)}
+@media(max-width:640px){nav b{display:none}}
+</style>
+<nav><div class="wrap"><b>Daiane Laurenti<i>.</i></b><div class="scroll"><a href="#projetos">Projetos</a><a href="#experiencia">Experiência</a><a href="#competencias">Competências</a><a href="#formacao">Formação</a><a href="#contato">Contato</a></div></div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:min(88vh,760px)}
+.hero .txt{padding:clamp(32px,6vw,88px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:22px}
+.hero h1{font-size:clamp(46px,7vw,88px)}
+.roles{display:flex;flex-wrap:wrap;gap:8px}
+.roles span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+.hero p{font-size:18px;color:var(--soft);max-width:34em;margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.art{background:var(--navy);position:relative;overflow:hidden;display:flex;align-items:center;padding:40px 0 40px 6%}
+.art::before{content:"";position:absolute;right:-12%;bottom:-30%;width:70%;aspect-ratio:1;border-radius:50%;background:var(--v)}
+.win{position:relative;width:118%;background:#fff;color:#111;border-radius:14px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);overflow:hidden;font-size:13px}
+.win .bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:var(--navy);color:#fff}
+.win .bar i{width:10px;height:10px;border-radius:50%;background:#2d4166}
+.win .bar i:first-child{background:var(--v)}
+.win .bar span{margin-left:10px;opacity:.75}
+.win .body{display:grid;grid-template-columns:120px minmax(0,1fr)}
+.side{background:#eef2f8;padding:14px 10px;display:flex;flex-direction:column;gap:6px}
+.side div{padding:7px 10px;border-radius:6px;color:#555}
+.side .on{background:var(--navy);color:#fff}
+.main{padding:16px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.kpis div{border:1px solid #eee;border-radius:8px;padding:8px 10px;color:#666}
+.kpis b{display:block;font:800 24px "Sofia Sans Condensed",sans-serif;color:var(--navy)}
+.kan{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.kan>div{background:#f2f5fa;border-radius:8px;padding:8px;display:flex;flex-direction:column;gap:6px}
+.kan h4{margin:0 0 2px;font-size:12px;color:#555;font-weight:600}
+.kan p{margin:0;background:#fff;border-radius:6px;padding:7px;box-shadow:0 1px 2px rgba(0,0,0,.08);font-size:12px}
+.kan p.hot{border-left:3px solid var(--v)}
+.art small{position:absolute;left:6%;bottom:12px;color:#fff;font-size:13px;opacity:.9}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.art{min-height:360px}.win{width:125%}}
+</style>
+<header class="hero">
+  <div class="txt">
+    <h1>Daiane Caroline Laurenti</h1>
+    <div class="roles"><span>Desenvolvedora Jr</span><span>Analista de Dados Jr</span><span>Analista Comercial Jr</span></div>
+    <p>Junto a rotina comercial e de e-commerce com o desenvolvimento de sistemas: crio apps, automações e dashboards que resolvem problemas reais da operação — de devoluções e logística a ponto eletrônico e leilões online.</p>
+    <div class="cta"><a class="btn solid" href="#projetos">Ver projetos</a><a class="btn" href="https://wa.me/5511960140013">Falar no WhatsApp</a></div>
+  </div>
+  <div class="art" aria-label="Ilustração de um sistema de gestão de devoluções com indicadores e quadro por etapa">
+    <div class="win">
+      <div class="bar"><i></i><i></i><i></i><span>Gestão de Devoluções</span></div>
+      <div class="body">
+        <div class="side"><div class="on">Painel</div><div>Solicitações</div><div>Aprovações</div><div>Refaturamento</div><div>Relatórios</div></div>
+        <div class="main">
+          <div class="kpis"><div>Em aprovação<b>12</b></div><div>No prazo (SLA)<b>91%</b></div><div>Concluídas<b>48</b></div></div>
+          <div class="kan">
+            <div><h4>Aprovação</h4><p class="hot">NF 30418 · Avaria</p><p>NF 30422 · Item faltante</p></div>
+            <div><h4>Validação NFD</h4><p>NF 30391 · Envio incorreto</p></div>
+            <div><h4>Coleta</h4><p>NF 30377 · Arrependimento</p><p>NF 30360 · Acordo</p></div>
+            <div><h4>Financeiro</h4><p>NF 30341 · Fiscal</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <small>Ilustração com dados de exemplo</small>
+  </div>
+</header>
+
+<style>
+#destaque{background:var(--navy);color:#eef3fb}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.feat .tag{color:var(--v);font-weight:600;margin:0 0 10px}
+.feat p{color:#c3cfe3;margin:14px 0 0}
+.flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.flow li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:center;background:#13284a;border-radius:10px;padding:10px 14px}
+.flow li b{width:36px;height:36px;border-radius:50%;background:var(--v);color:#fff;display:grid;place-items:center;font:800 18px "Sofia Sans Condensed",sans-serif}
+.flow li span small{display:block;color:#93a5c4;font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.go2{margin-top:20px;background:var(--v);border-color:var(--v);color:#fff}
+.chips span{font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid currentColor;opacity:.85}
+@media(max-width:860px){.feat{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="destaque" class="band"><div class="wrap feat">
+  <div>
+    <p class="tag">Projeto em destaque · Grupo Nautika</p>
+    <h2>Gestão de Devoluções, Refaturamento e Planner Comercial em um só sistema</h2>
+    <p>Sistema web usado pelos setores da empresa para abrir, aprovar e acompanhar devoluções de clientes. Começou como o formulário de solicitação de devolução e cresceu até unificar o módulo de refaturamento e o planner administrativo-comercial em um único código, banco e deploy.</p>
+    <p>Inclui formulário público com protocolo, aprovação obrigatória da diretoria, painéis por setor com SLA e quadro Kanban, leitura automática da nota fiscal anexada, avisos por canal no Microsoft Teams e exportação para Power BI.</p>
+    <a class="btn go2" href="https://gest-o-devolu-o.vercel.app">Acessar o sistema →</a>
+    <div class="chips"><span>Next.js</span><span>PostgreSQL</span><span>Drizzle</span><span>Vercel</span><span>Microsoft Teams</span><span>Power BI</span></div>
+  </div>
+  <ol class="flow" aria-label="Fluxo da devolução por setor">
+    <li><b>1</b><span>Solicitação e protocolo<small>Comercial registra cliente, NF de origem e motivo</small></span></li>
+    <li><b>2</b><span>Aprovação da diretoria<small>Diretora e gerente aprovam ou reprovam</small></span></li>
+    <li><b>3</b><span>Validação da NF de devolução<small>Leitura automática dos itens do anexo</small></span></li>
+    <li><b>4</b><span>Coleta e recebimento<small>Transportes agenda; recebimento confere o material</small></span></li>
+    <li><b>5</b><span>Financeiro conclui<small>Histórico, SLA e relatórios exportáveis</small></span></li>
+  </ol>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card .k{font-size:13px;font-weight:600;color:var(--vk);margin:0}
+.card h3{font-size:26px}
+.card p{margin:0;color:var(--soft)}
+.card .chips{margin-top:auto;padding-top:8px}
+.card .chips span{opacity:1;border-color:var(--line);background:var(--bg)}
+.card a.go{font-weight:600;color:var(--vk);text-decoration:none}
+.card a.go:hover{text-decoration:underline}
+.filt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filt button{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.filt button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filt button:focus-visible{outline:3px solid var(--v);outline-offset:2px}
+</style>
+<section id="projetos" class="band"><div class="wrap">
+  <h2>Projetos</h2>
+  <div class="filt" role="group" aria-label="Filtrar projetos">
+    <button id="f-todos" data-f="todos" aria-pressed="true">Todos</button>
+    <button id="f-sis" data-f="sis" aria-pressed="false">Sistemas web</button>
+    <button id="f-app" data-f="app" aria-pressed="false">Apps e produtos</button>
+    <button id="f-dados" data-f="dados" aria-pressed="false">Dados e automação</button>
+  </div>
+  <div class="grid" id="lista"></div>
+</div></section>
+
+<style>
+#experiencia{background:var(--card)}
+.tl{display:grid;gap:0;border-left:3px solid var(--v);margin-left:8px}
+.job{position:relative;padding:0 0 32px 28px}
+.job::before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--v)}
+.job .d{font-size:14px;color:var(--soft);font-weight:600}
+.job h3{font-size:28px;margin:4px 0 2px}
+.job .e{font-weight:600;margin:0 0 8px}
+.job ul{margin:0;padding-left:18px;color:var(--soft)}
+.job li{margin-bottom:4px}
+</style>
+<section id="experiencia" class="band"><div class="wrap">
+  <h2>Experiência</h2>
+  <div class="tl" id="jobs"></div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+.sk h3{font-size:22px;margin:0 0 10px}
+.sk .chips{margin:0 0 22px}
+.sk .chips span{opacity:1;border-color:var(--line);background:var(--card);font-weight:500;font-size:15px;padding:6px 14px}
+.edu{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.edu li{border-bottom:1px solid var(--line);padding-bottom:14px}
+.edu b{display:block;font-size:18px}
+.edu span{color:var(--soft)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="wrap two">
+  <div id="competencias" class="sk">
+    <h2>Competências</h2>
+    <h3>Negócio e dados</h3>
+    <div class="chips"><span>Análise comercial</span><span>E-commerce e marketplaces</span><span>Precificação e promoções</span><span>Indicadores e metas</span><span>Power BI</span><span>Protheus</span><span>CRM</span></div>
+    <h3>Desenvolvimento</h3>
+    <div class="chips"><span>JavaScript</span><span>Next.js / React</span><span>Node.js</span><span>Python</span><span>Flask / FastAPI</span><span>C# e .NET</span><span>Flutter</span><span>HTML/CSS</span><span>PostgreSQL</span><span>Prisma</span><span>Git e GitHub</span><span>Vercel</span></div>
+    <h3>IA e automação</h3>
+    <div class="chips"><span>Automação com IA</span><span>Prompts para agentes de IA</span><span>Microsoft Teams Workflows</span></div>
+  </div>
+  <div id="formacao">
+    <h2>Formação</h2>
+    <ul class="edu">
+      <li><b>Análise e Desenvolvimento de Sistemas</b><span>Centro Universitário ETEP · em andamento</span></li>
+      <li><b>Formação Back-End</b><span>Alura + Oracle</span></li>
+      <li><b>Certificações</b><span>Power BI · Python · JavaScript</span></li>
+      <li><b>Ensino Médio completo</b><span>2007 – 2009</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+#contato{background:var(--v);color:#fff}
+#contato h2{font-size:clamp(38px,6vw,64px);margin-bottom:12px}
+#contato p{font-size:18px;margin:0 0 24px;max-width:36em}
+.ct{display:flex;flex-wrap:wrap;gap:12px}
+#contato .btn{border-color:#fff;color:#fff}
+#contato .btn.solid{background:var(--navy);color:#fff;border-color:var(--navy)}
+.ct-txt{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 28px;font-weight:600}
+footer{padding:20px max(5vw,16px);font-size:14px;color:var(--soft);text-align:center}
+</style>
+<section id="contato" class="band"><div class="wrap">
+  <h2>Vamos conversar?</h2>
+  <p>Aberta a oportunidades como Desenvolvedora Jr, Analista de Dados Jr ou Analista Comercial Jr em Guarulhos, São Paulo ou remoto.</p>
+  <div class="ct"><a class="btn solid" href="https://wa.me/5511960140013">WhatsApp</a><a class="btn" href="mailto:dlaurenti764@gmail.com">Enviar e-mail</a></div>
+  <div class="ct-txt"><span>(11) 96014-0013</span><span>dlaurenti764@gmail.com</span><span>Guarulhos – SP</span></div>
+</div></section>
+<footer>Daiane Caroline Laurenti · Portfólio</footer>
+
+<script>
+{
+const P=[
+ {c:"sis",k:"Grupo Nautika",t:"Leilão Híbrido B2B",d:"Site de leilão online para clientes empresariais, com lances e compra imediata, valor de corte por lote, agendamento automático de lotes diários, alertas de lance por e-mail e recuperação de senha.",s:["Python","Flask","Turso","Vercel","Microsoft 365"],u:"https://leilao.gruponautika.com.br",ul:"Acessar o leilão"},
+ {c:"sis",k:"Grupo Nautika",t:"Etiquetas de Coleta",d:"App que envia etiquetas e notas fiscais de marketplaces (Amazon, Decathlon) para a logística imprimir antes da coleta, com telas separadas para solicitante e logística e login por usuário.",s:["Next.js","Turso","Vercel Blob","Vercel"],u:"https://etiquetas-coleta.vercel.app",ul:"Acessar o sistema"},
+ {c:"sis",k:"Grupo Nautika",t:"Notas de Devolução",d:"Cadastro das notas de devolução com leitura automática do arquivo da nota (empresa, CNPJ, SKUs, quantidades, NFs) e exportação da relação para análise no Power BI.",s:["Next.js","PostgreSQL","Vercel","Power BI"]},
+ {c:"sis",k:"Grupo Nautika",t:"NexoNetiq",d:"Sistema de leitura de pedidos e impressão de etiquetas, migrado de plataforma para hospedagem própria com banco Postgres.",s:["Next.js","Prisma","PostgreSQL"]},
+ {c:"app",k:"Produto MinervaTech",t:"PontoRH",d:"Sistema de ponto eletrônico: o funcionário registra entrada, almoço, retorno e saída em 2 cliques no app, com localização, cálculo de horas extras e atrasos e logo do cliente no app. Já implantado em uma empresa cliente.",s:["App mobile","PostgreSQL (Neon)","Vercel"]},
+ {c:"app",k:"Produto MinervaTech",t:"Calculadora CLT",d:"Calculadora trabalhista com a nova regra da jornada 5x2: soma horas trabalhadas e sugere a saída automaticamente a partir da entrada.",s:["JavaScript","Netlify"],u:"https://calculadora-clt-minervatech.netlify.app",ul:"Abrir a calculadora"},
+ {c:"app",k:"Projeto para cliente",t:"Portaria Digital",d:"Controle de entrada e saída de veículos no pátio de uma locadora: leitura de QR Code, registro de combustível com foto, conferência de estepe e painel web, com acesso por CPF e senha.",s:["Flutter","Android","Painel web","Vercel"]},
+ {c:"app",k:"Projeto para cliente",t:"Pedidos e Entregas",d:"Sistema completo para uma distribuidora de gelo: pedidos e rotas, catálogo online, PDV com caixa, fiado, estoque e produção, freezers em comodato, financeiro e acessos por equipe.",s:["Next.js","PostgreSQL","Vercel"]},
+ {c:"dados",k:"CRM e IA",t:"CRM Minerva e automação com IA",d:"Criação do CRM Minerva, automações com IA e desenvolvimento de prompts para agentes de IA.",s:["IA","Automação","Prompts"]},
+ {c:"dados",k:"E-commerce",t:"Power BI Mercado Livre",d:"Dashboard de vendas do Mercado Livre atualizado a partir de arquivos exportados, para acompanhar desempenho de produtos e metas.",s:["Power BI","Excel"]},
+ {c:"dados",k:"Indicadores",t:"Acompanhamento diário de devoluções",d:"Relatório de aprovações de devolução levado ao Power BI: NF, solicitante, status, com quem está pendente e motivo.",s:["Power BI","CSV","OneDrive"]},
+ {c:"app",k:"Projeto pessoal",t:"Compras do Mês",d:"App de controle de compras da casa: ajusta a quantidade a comprar conforme o estoque, registra notas de mercados para comparar preços e acompanha o orçamento do mês.",s:["Web app"]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const lista=document.getElementById("lista");
+function render(f){
+ lista.innerHTML=P.filter(p=>f==="todos"||p.c===f).map(p=>`<article class="card"><p class="k">${esc(p.k)}</p><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>${p.u?`<a class="go" href="${esc(p.u)}">${esc(p.ul)} →</a>`:""}<div class="chips">${p.s.map(x=>`<span>${esc(x)}</span>`).join("")}</div></article>`).join("");
+}
+render("todos");
+document.querySelectorAll(".filt button").forEach(b=>b.addEventListener("click",()=>{
+ document.querySelectorAll(".filt button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+ render(b.dataset.f);
+}));
+const J=[
+ {d:"Junho 2025 – atual",t:"Estagiária de Análise Comercial / E-commerce",e:"Grupo Nautika · Guarulhos/SP",i:["Apoio na análise de precificação, promoções e desempenho de produtos em marketplaces","Acompanhamento de metas de vendas, margem líquida e indicadores comerciais","Relatórios e análises de desempenho para apoio à gestão","Monitoramento de concorrentes e identificação de oportunidades de melhoria","Desenvolvimento de sistemas internos, como o formulário e o fluxo de solicitação de devolução"]},
+ {d:"Março 2024 – setembro 2024",t:"Assistente Administrativo Comercial",e:"Agrofauna Comércio de Insumos · Guarulhos/SP",i:["Elaboração de planilhas, controles e relatórios","Emissão e lançamento de notas fiscais","Atendimento ao cliente e apoio em propostas comerciais","Acompanhamento de pedidos e processos internos"]},
+ {d:"Fevereiro 2023 – março 2024",t:"Vendedora Comercial e SAC",e:"Agrofauna Comércio de Insumos · Guarulhos/SP",i:["Gestão e planejamento de carteira de clientes e prospecção B2B","Tratamento de leads com CRM e automação","Cotações, fechamento de vendas e cadastro de novos clientes"]}
+];
+document.getElementById("jobs").innerHTML=J.map(j=>`<div class="job"><span class="d">${esc(j.d)}</span><h3>${esc(j.t)}</h3><p class="e">${esc(j.e)}</p><ul>${j.i.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`).join("");
+}
+</script>
+</body>
+</html>
